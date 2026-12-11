@@ -14,6 +14,9 @@
 {%- endif -%}
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+{%- if page.url == "/" %}
+<meta name="google-site-verification" content="hxjTgwzDPJFd2UDihsAe0EWOKHepDHz60R9BtxYl3z4">
+{%- endif %}
 <title>{{ titolo }}</title>
 <meta name="description" content="{{ descrizione | escape }}">
 {%- if site.anteprima %}
