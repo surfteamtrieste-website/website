@@ -57,3 +57,14 @@
   }
 }
 </script>
+{%- if page.url == "/" %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "{{ club.nome }}",
+  "alternateName": "Surf Team Trieste A.S.D.",
+  "url": "{{ '/' | absolute_url }}"
+}
+</script>
+{%- endif %}
