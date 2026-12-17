@@ -117,20 +117,19 @@ segna 0 nodi di media e di raffica o quando Vento Trieste non risponde.
 
 ---
 
-## Passaggio a www.surfteamtrieste.com (quando l'anteprima è approvata)
+## Dominio www.surfteamtrieste.com
 
-Il dominio è registrato su **Register.com** (scadenza **17 maggio 2027**: attivare il
-rinnovo automatico). I passaggi:
+Online su www.surfteamtrieste.com dal **17 dicembre 2026**.
 
-1. In **Settings → Pages → Custom domain** scrivere `www.surfteamtrieste.com` e salvare.
-2. Nel pannello DNS di Register.com:
-   - record `CNAME` per `www` → `surfteamtrieste-website.github.io`
-   - record `A` per il dominio senza www → `185.199.108.153`, `185.199.109.153`,
-     `185.199.110.153`, `185.199.111.153`
-   - **non toccare i record MX** (sono quelli della posta Google).
-3. Quando GitHub mostra il dominio verificato, spuntare **Enforce HTTPS** (il certificato è gratuito).
-4. In `_config.yml`: `url: "https://www.surfteamtrieste.com"`, `baseurl: ""`, `anteprima: false`.
-5. Disattivare il vecchio sito su Weebly.
+- **Registrar:** Register.com, gestito dal pannello domini di Weebly (account del club). Intestatario: Surf Team
+  Trieste A.S.D. Scadenza **17 maggio 2027**, insieme al piano Weebly.
+- **DNS:** su **Cloudflare**, account surfteamtrieste@gmail.com (nameserver `april.ns.cloudflare.com` e
+  `neil.ns.cloudflare.com`). Tutti i record sono «DNS only» (nuvola grigia):
+  - `A` per il dominio senza www → `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
+  - `CNAME` per `www` → `surfteamtrieste-website.github.io`
+  - `MX` della posta Google (non toccarli) e `TXT` di verifica di Google Search Console.
+- **GitHub Pages:** il file `CNAME` del repository dice a GitHub il dominio; in Settings → Pages è attivo
+  **Enforce HTTPS** (certificato gratuito).
 
 ---
 
@@ -141,4 +140,4 @@ Sito [Jekyll](https://jekyllrb.com) costruito da GitHub Pages (Settings → Page
 (Bricolage Grotesque per i titoli, Instrument Sans per i testi, licenza OFL in `assets/fonts/`), stile e script
 sono tutti nel repository.
 
-Anteprima in locale: `jekyll serve` e poi http://127.0.0.1:4000/website/
+Anteprima in locale: `jekyll serve` e poi http://127.0.0.1:4000/
